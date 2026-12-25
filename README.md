@@ -1,6 +1,6 @@
 # Miniapps
 
-[![CI](https://github.com/Godoy94/miniapps/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/miniapps/actions/workflows/ci.yml)
+[![CI](https://github.com/Godoy94/web-miniapps/actions/workflows/ci.yml/badge.svg)](https://github.com/Godoy94/web-miniapps/actions/workflows/ci.yml)
 
 Os cinco mini-apps do [Gustavo Godoy](https://github.com/Godoy94) — contador, relógio, calculadora, troca de cor e lista de tarefas — escritos três vezes, uma em cada framework. A ideia, o texto, as rotas e o visual são os mesmos. O que muda é a ferramenta.
 
@@ -16,21 +16,21 @@ Cada um nasceu como uma página solta em HTML e JavaScript. A primeira reunião 
 
 A história de cada repositório de origem, com os links, está no [README da versão React](react/README.md).
 
-![Página inicial](react/docs/screenshots/inicio-desktop.png)
+![Página inicial dos Miniapps com os cartões dos cinco mini-apps](docs/screenshot.png)
 
 ## As três pastas
 
 | Pasta | O que tem |
 | --- | --- |
-| [`react/`](react/) | React 19, Vite, TypeScript, Tailwind CSS 4, React Router e Vitest |
-| [`angular/`](angular/) | Angular 22, componentes standalone, sem Zone.js, Tailwind CSS 4 e Vitest |
-| [`vue/`](vue/) | Vue 3, Vite, TypeScript, Vue Router, Tailwind CSS 4 e Vitest |
+| [`react/`](react/) | React 19.3, Vite, TypeScript, Tailwind CSS 4, React Router e Vitest |
+| [`angular/`](angular/) | Angular 22.3, componentes standalone, sem Zone.js, Tailwind CSS 4 e Vitest |
+| [`vue/`](vue/) | Vue 3.5, Vite, TypeScript, Vue Router, Tailwind CSS 4 e Vitest |
 
 Cada pasta é um projeto completo, com o próprio `package.json`. Não precisa instalar a raiz: entre na pasta da versão que você quer ver.
 
 ## Como rodar
 
-Requisito: Node.js 22.23 ou mais recente. O Angular desta safra pede pelo menos 22.22.
+Requisito: Node.js 22.22 ou mais recente (o CI roda no Node 22).
 
 ```bash
 cd react
@@ -43,6 +43,7 @@ Troque `react` por `angular` ou `vue`. O endereço local aparece no terminal. Em
 Para gerar o build e rodar os testes, na mesma pasta:
 
 ```bash
+npm run lint
 npm test
 npm run build
 ```
@@ -53,7 +54,7 @@ Os testes cobrem a lógica e a tela de cada mini-app, inclusive os casos chatos:
 
 ## Integração contínua
 
-O workflow [CI](https://github.com/Godoy94/miniapps/actions/workflows/ci.yml) instala, compila e testa as três versões em todo push na `main` e em todo pull request.
+O workflow [CI](https://github.com/Godoy94/web-miniapps/actions/workflows/ci.yml) instala, roda o lint com oxlint, compila e testa as três versões no Node 22, em todo push na `main` e em todo pull request.
 
 ## Capturas
 
