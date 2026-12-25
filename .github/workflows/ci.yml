@@ -13,13 +13,15 @@ jobs:
       run:
         working-directory: react
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 22.23.4
+          node-version: 22
           cache: npm
           cache-dependency-path: react/package-lock.json
       - run: npm ci
+      - name: Lint
+        run: npm run lint
       - run: npm run build
       - run: npm test
 
@@ -30,13 +32,15 @@ jobs:
       run:
         working-directory: vue
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 22.23.4
+          node-version: 22
           cache: npm
           cache-dependency-path: vue/package-lock.json
       - run: npm ci
+      - name: Lint
+        run: npm run lint
       - run: npm run build
       - run: npm test
 
@@ -47,12 +51,14 @@ jobs:
       run:
         working-directory: angular
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 22.23.4
+          node-version: 22
           cache: npm
           cache-dependency-path: angular/package-lock.json
       - run: npm ci
+      - name: Lint
+        run: npm run lint
       - run: npm run build
       - run: npm test
