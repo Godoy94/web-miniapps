@@ -12,7 +12,7 @@ A ideia de cada mini-app continua a do repositório de origem. A reescrita troca
 
 Soma, subtrai e zera. O número fica verde acima de zero e vermelho abaixo.
 
-- Origem: [Godoy94/simple-counter](https://github.com/Godoy94/simple-counter) e [Godoy94/CounterSimple](https://github.com/Godoy94/CounterSimple)
+- Origem: [Godoy94/angular-simple-counter](https://github.com/Godoy94/angular-simple-counter) e [Godoy94/react-counter-simple](https://github.com/Godoy94/react-counter-simple)
 - Versão publicada do original: [simple-counter-kohl.vercel.app](https://simple-counter-kohl.vercel.app)
 - O que entrou na reescrita: a cor do número. No `simple-counter` havia uma função `colors()`, mas ela só escrevia no console e só era chamada no decremento. O `CounterSimple` é o modelo inicial do Create React App, sem a lógica do contador — a interação veio do `simple-counter`.
 
@@ -22,7 +22,7 @@ Soma, subtrai e zera. O número fica verde acima de zero e vermelho abaixo.
 
 Horas, minutos e segundos no horário de Brasília, com a data por extenso.
 
-- Origem: [Godoy94/clockBasic](https://github.com/Godoy94/clockBasic)
+- Origem: [Godoy94/angular-clock-basic](https://github.com/Godoy94/angular-clock-basic)
 - Versão publicada do original: [clock-basic.vercel.app](https://clock-basic.vercel.app)
 - O que entrou na reescrita: o fuso `America/Sao_Paulo`. O original usava `Date#getHours()` do computador de quem abria a página, embora o título dissesse “Horário de Brasília”.
 
@@ -32,7 +32,7 @@ Horas, minutos e segundos no horário de Brasília, com a data por extenso.
 
 As quatro operações, vírgula, apagar o último dígito e limpar. Dá para usar os botões ou o teclado.
 
-- Origem: [Godoy94/pureJSCalculator](https://github.com/Godoy94/pureJSCalculator) e [Godoy94/appCalculator](https://github.com/Godoy94/appCalculator)
+- Origem: [Godoy94/angular-calculator](https://github.com/Godoy94/angular-calculator) e [Godoy94/react-calculator](https://github.com/Godoy94/react-calculator)
 - O que entrou na reescrita: as duas calculadoras viraram uma. Do `pureJSCalculator` ficaram os dígitos, as quatro operações, o apagar (`<=`) e o igual. Do `appCalculator` ficaram a vírgula, o AC e o encadeamento (o resultado parcial entra na operação seguinte). O cálculo é aritmético direto — o `appCalculator` usava `eval`. Divisão por zero mostra um aviso em vez de `Infinity`.
 
 ![Calculadora com o resultado de uma soma](docs/screenshots/calculadora.png)
@@ -41,7 +41,7 @@ As quatro operações, vírgula, apagar o último dígito e limpar. Dá para usa
 
 Um botão troca o painel entre oito cores: amarelo, vermelho, laranja, verde, rosa, azul, branco e roxo. O nome da cor aparece na tela e o texto troca de claro para escuro para continuar legível.
 
-- Origem: [Godoy94/changeColor](https://github.com/Godoy94/changeColor)
+- Origem: [Godoy94/angular-change-color](https://github.com/Godoy94/angular-change-color)
 - Versão publicada do original: [change-color-three.vercel.app](https://change-color-three.vercel.app)
 - O que entrou na reescrita: a troca fica no painel do mini-app, não no `body` da página inteira, para não vazar para as outras rotas. A cor atual não se repete no clique seguinte.
 
@@ -51,7 +51,7 @@ Um botão troca o painel entre oito cores: amarelo, vermelho, laranja, verde, ro
 
 Campo “Digite a tarefa”, botão para adicionar e lista numerada. Texto vazio ou só com espaços é ignorado.
 
-- Origem: [Godoy94/todoListVanilla](https://github.com/Godoy94/todoListVanilla)
+- Origem: [Godoy94/react-todo-list](https://github.com/Godoy94/react-todo-list)
 - O que entrou na reescrita: marcar como concluída, remover um item e guardar a lista neste navegador (`localStorage`, chave `miniapps.tarefas:v1`). O original só acrescentava `<li>`.
 
 ![Lista com uma tarefa adicionada](docs/screenshots/tarefas.png)

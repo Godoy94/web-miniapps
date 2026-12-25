@@ -23,8 +23,8 @@ export const miniapps: MiniApp[] = [
     summary: 'Some, subtraia e zere. A cor acompanha o sinal do número.',
     description: 'Aumente, diminua ou zere. Acima de zero o número fica verde; abaixo, vermelho.',
     origins: [
-      { name: 'simple-counter', href: 'https://github.com/Godoy94/simple-counter' },
-      { name: 'CounterSimple', href: 'https://github.com/Godoy94/CounterSimple' },
+      { name: 'angular-simple-counter', href: 'https://github.com/Godoy94/angular-simple-counter' },
+      { name: 'react-counter-simple', href: 'https://github.com/Godoy94/react-counter-simple' },
     ],
     live: {
       name: 'Versão publicada',
@@ -37,7 +37,7 @@ export const miniapps: MiniApp[] = [
     path: '/relogio',
     summary: 'Horas, minutos e segundos no horário de Brasília.',
     description: 'Três casas — hora, minuto e segundo — atualizadas no fuso de Brasília.',
-    origins: [{ name: 'clockBasic', href: 'https://github.com/Godoy94/clockBasic' }],
+    origins: [{ name: 'angular-clock-basic', href: 'https://github.com/Godoy94/angular-clock-basic' }],
     live: {
       name: 'Versão publicada',
       href: 'https://clock-basic.vercel.app',
@@ -50,8 +50,8 @@ export const miniapps: MiniApp[] = [
     summary: 'Quatro operações, vírgula, apagar e limpar.',
     description: 'Digite pelo mouse ou pelo teclado: soma, subtração, multiplicação e divisão.',
     origins: [
-      { name: 'pureJSCalculator', href: 'https://github.com/Godoy94/pureJSCalculator' },
-      { name: 'appCalculator', href: 'https://github.com/Godoy94/appCalculator' },
+      { name: 'angular-calculator', href: 'https://github.com/Godoy94/angular-calculator' },
+      { name: 'react-calculator', href: 'https://github.com/Godoy94/react-calculator' },
     ],
   },
   {
@@ -60,7 +60,7 @@ export const miniapps: MiniApp[] = [
     path: '/trocar-cor',
     summary: 'Um toque troca o painel entre oito cores.',
     description: 'A mesma lista de cores do projeto original, agora com o nome escrito na tela.',
-    origins: [{ name: 'changeColor', href: 'https://github.com/Godoy94/changeColor' }],
+    origins: [{ name: 'angular-change-color', href: 'https://github.com/Godoy94/angular-change-color' }],
     live: {
       name: 'Versão publicada',
       href: 'https://change-color-three.vercel.app',
@@ -72,7 +72,7 @@ export const miniapps: MiniApp[] = [
     path: '/tarefas',
     summary: 'Anote, conclua e apague. A lista fica salva neste navegador.',
     description: 'Escreva a tarefa e adicione. Dá para marcar como concluída e remover.',
-    origins: [{ name: 'todoListVanilla', href: 'https://github.com/Godoy94/todoListVanilla' }],
+    origins: [{ name: 'react-todo-list', href: 'https://github.com/Godoy94/react-todo-list' }],
   },
 ]
 
